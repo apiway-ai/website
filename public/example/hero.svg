@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<rect width="1600" height="1000" fill="#e9e4dc"/>
+<rect y="720" width="1600" height="280" fill="#cbbfae"/>
+<rect x="992" y="120" width="416" height="460" fill="#f8f6f2" stroke="#3d3a36" stroke-opacity=".15" stroke-width="6"/>
+<line x1="1200" y1="120" x2="1200" y2="580" stroke="#3d3a36" stroke-opacity=".15" stroke-width="6"/>
+<rect x="192" y="200" width="256" height="200" fill="#b89f7e" opacity=".55"/>
+<rect x="160" y="520" width="704" height="160" rx="30" fill="#3d3a36" opacity=".88"/>
+<rect x="160" y="440" width="704" height="100" rx="30" fill="#3d3a36" opacity=".7"/>
+<rect x="208" y="680" width="32" height="60" fill="#3d3a36"/>
+<rect x="784" y="680" width="32" height="60" fill="#3d3a36"/>
+<ellipse cx="1120" cy="800" rx="192" ry="30" fill="#3d3a36" opacity=".12"/>
+<rect x="1024" y="620" width="192" height="120" rx="20" fill="#b89f7e"/>
+<line x1="1440" y1="720" x2="1440" y2="300" stroke="#3d3a36" stroke-width="5"/>
+<path d="M1376 300 L1504 300 L1472 220 L1408 220 Z" fill="#b89f7e"/>
+</svg>
